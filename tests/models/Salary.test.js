@@ -1,7 +1,5 @@
-import { describe, it } from 'vitest';
-
-// TODO: Import expect and beforeEach from 'vitest'.
-// TODO: Import Salary.
+import { describe, it, expect, beforeEach } from 'vitest';
+import { Salary } from '../../src/models/Salary.js';
 
 describe('Salary', () => {
   // TODO: Create a valid salary in beforeEach, as in Expense.test.js.
