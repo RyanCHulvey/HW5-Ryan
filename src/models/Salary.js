@@ -1,4 +1,4 @@
-// TODO: Import MoneyEntry from './MoneyEntry.js'.
+import { MoneyEntry } from './MoneyEntry.js';
 
 /**
  * A salary payment: an amount received on a pay date.
