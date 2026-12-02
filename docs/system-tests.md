@@ -51,7 +51,7 @@ Do a **clean start**, so every test begins with no data:
 | ST-UC2-S1-01 | Instructor | Add a valid salary<br>**Technique:** REQ<br>**Input:** Pay date `2026-11-01`, amount `3000`. Click **Add salary** | Row `Nov 2026 · 3000.00` appears. The form clears |  |
 | ST-UC2-S1-02 | Instructor | Negative amount<br>**Technique:** DT<br>**Input:** Pay date `2026-11-01`, amount `-500`. Click **Add salary** | Browser shows "Value must be greater than or equal to 0.01." Nothing is added |  |
 | ST-UC2-S1-03 | Ryan Hulvey | Salary amount has more than two decimal places<br>Technique: EC<br>Input: Pay date 2026-11-01, amount 3000.5555. Click Add salary | Row shows amount 3000.56; the form clears | Pass |
-|  |  | TODO (UC-2): Edit a salary |  |  |
+| ST-UC2-S1-04 | Ryan Hulvey | Pay date left empty<br>Technique: EC<br>Input: Leave Pay date empty, enter amount 3000. Click Add salary | Browser prevents submission and displays a required-field validation message | Pass |
 |  |  | TODO (UC-2): Delete a salary |  |  |
 |  |  | TODO (UC-2): Pay date left empty |  |  |
 |  |  | TODO (UC-3): Totals after adding a basic expense, an extra expense and a salary |  |  |
