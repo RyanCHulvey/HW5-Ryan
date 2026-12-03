@@ -54,10 +54,10 @@ Do a **clean start**, so every test begins with no data:
 | ST-UC2-S4-01 | Ryan Hulvey | Delete a salary<br>Technique: REQ<br>Preconditions: ST-UC2-S1-01 done<br>Input: Click Delete on Nov 2026 · 3000.00. Then refresh the page | The row disappears and the salary is not restored after refresh | Pass |
 | ST-UC2-S3-01 | Ryan Hulvey | Edit a salary<br>Technique: REQ<br>Preconditions: ST-UC2-S1-01 done<br>Input: Click Edit on Nov 2026 · 3000.00. Change amount to 3500. Click Save salary | Row changes to Nov 2026 · 3500.00, and the form clears | Pass |
 | ST-UC2-S1-04 | Ryan Hulvey | Pay date left empty<br>Technique: EC<br>Input: Leave Pay date empty, enter amount 3000. Click Add salary | Browser prevents submission and displays a required-field validation message | Pass |
-|  |  | TODO (UC-3): Totals after adding a basic expense, an extra expense and a salary |  |  |
-|  |  | TODO (UC-3): No salaries saved |  |  |
-|  |  | TODO (UC-3): Expenses higher than salary (negative savings) |  |  |
-|  |  | TODO (UC-3): Summary updates after an expense is deleted |  |  |
+| ST-UC3-S2-01 | Ryan Hulvey | Totals after adding a basic expense, an extra expense, and a salary<br>Technique: REQ<br>Preconditions: Add a basic expense of 100, an extra expense of 50, and a salary of 3000 | Summary shows basic needs 100.00, extra 50.00, total expenses 150.00, salary 3000.00, and savings 2850.00 | Pass |
+| ST-UC3-S2-02 | Ryan Hulvey | No salaries saved<br>Technique: EC<br>Preconditions: Add no salaries<br>Input: Refresh the page | Summary shows salary 0.00 and savings equal to the negative of the total expenses | Pass |
+| ST-UC3-S2-03 | Ryan Hulvey | Expenses higher than salary<br>Technique: EC<br>Preconditions: Add an expense of 500 and a salary of 300 | Summary shows salary 300.00, total expenses 500.00, and savings -200.00 | Pass |
+| ST-UC3-S2-04 | Ryan Hulvey | Summary updates after an expense is deleted<br>Technique: REQ<br>Preconditions: Add a basic expense of 100 and a salary of 3000<br>Input: Delete the expense, then refresh the page | Basic needs and total expenses become 0.00, while savings return to 3000.00 | Pass |
 
 **Notes:**
 
