@@ -60,7 +60,7 @@ Do a **clean start**, so every test begins with no data:
 | ST-UC3-S2-04 | Ryan Hulvey | Summary updates after an expense is deleted<br>Technique: REQ<br>Preconditions: Add a basic expense of 100 and a salary of 3000<br>Input: Delete the expense, then refresh the page | Basic needs and total expenses become 0.00, while savings return to 3000.00 | Pass |
 
 **Notes:**
-
+- Formatting of responses for system tests were remediated/checked with assistance from Copilot. All System tests were performed by me.
 - Feel free to add additional tests.
 - **Boundary values:** the boundary in our case is `0.01`. This is because the smallest money amount we accept is 0.01 not 0. So, the three tests are `0.00` (below), `0.01` (at) and `0.02` (above).
 - **In a real project there would be many more tests.** We kept this list short for the assignment. For example, a full test plan would also cover what happens when the server is not running or the data file cannot be saved, when the same expense is deleted in two browser tabs, the list limit of 3 (below, at and above), descriptions at the 100-character limit, and unusual input such as `<script>` tags or very large amounts.
